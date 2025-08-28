@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36202.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AspCoreClass", "AspCoreClass\AspCoreClass.csproj", "{10ECB54E-783D-31C5-DA9B-0B286547D577}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CategoryProducts", "CategoryProducts\CategoryProducts.csproj", "{0873D47D-8E9A-C10D-4554-5D1A0715F723}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CustomerWebSite", "CustomerWebSite\CustomerWebSite.csproj", "{BDAD95E9-1403-CF8C-7A5B-AA7F913A779D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{10ECB54E-783D-31C5-DA9B-0B286547D577}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{10ECB54E-783D-31C5-DA9B-0B286547D577}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{10ECB54E-783D-31C5-DA9B-0B286547D577}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{10ECB54E-783D-31C5-DA9B-0B286547D577}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0873D47D-8E9A-C10D-4554-5D1A0715F723}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0873D47D-8E9A-C10D-4554-5D1A0715F723}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0873D47D-8E9A-C10D-4554-5D1A0715F723}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0873D47D-8E9A-C10D-4554-5D1A0715F723}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BDAD95E9-1403-CF8C-7A5B-AA7F913A779D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BDAD95E9-1403-CF8C-7A5B-AA7F913A779D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BDAD95E9-1403-CF8C-7A5B-AA7F913A779D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BDAD95E9-1403-CF8C-7A5B-AA7F913A779D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E8ED967B-D6B7-489E-8FA0-2ADCA715C890}
+	EndGlobalSection
+EndGlobal
